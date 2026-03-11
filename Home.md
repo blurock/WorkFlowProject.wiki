@@ -1,4 +1,18 @@
-Workflow Project Notes
+# Overview
+
+Project | Deployment Platform | Production URL
+-- | -- | --
+Main Chatbot (Frontend) | Firebase Hosting | https://blurock-database.web.app
+Admin UI (Manager Frontend) | Firebase Hosting | https://blurock-admin.web.app
+Data Logic (Backend Manager) | Google Cloud Run | https://backend-data-manager-315685320181.europe-west1.run.app
+Chat Logic (Backend Orchestration) | Google Cloud Run | https://my-java-backend-315685320181.europe-west1.run.app
+
+
+
+# Workflow Project Notes
 
 [Deployment of the System](deployment) These are brief notes on deploying the chat and the admin (frontend and backend).
 [Notes on Authentication](authenticationnotes) These list a series of possibilities for authentication. For future reference
+
+
+
