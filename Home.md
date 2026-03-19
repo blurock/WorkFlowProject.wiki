@@ -16,6 +16,7 @@ Chat Logic (Backend Orchestration) | Google Cloud Run | https://my-java-backend
 * [Ketcher Notes](KetcherImplementationNotes) These are notes on the ketcher molecular drawing implementation
 * [@Autowired (Dependency Injection)](Autowired) Tells Spring to automatically provide the required dependency (like a database connection).
 * [@PostConstruct (Lifecycle Initialization)](PostConstruct) Runs a method once the object is fully built and all its "plugs" (@Autowired) are connected.
+* [SnapshotListener](SnapshotListener) Listening for changes in the Firestore collections and documents
 
 
 
