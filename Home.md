@@ -23,7 +23,7 @@ Chat Logic (Backend Orchestration) | Google Cloud Run | https://my-java-backend
 # Notes
 * [Workflow: Run a single Transaction](WorkFlowRunTransaction) Designing the workflow to run a transaction
 * [SessionId](SessionId) How the session ID is instatiated
-* [Environment Variables for Cloud Deployment][EnvironmentVariables] 
+* [Environment Variables for Cloud Deployment](EnvironmentVariables) Where are environment variables (passwords, configurations, etc.) stored for a JAVA cloud deployment
 
 
 
