@@ -19,6 +19,7 @@ Chat Logic (Backend Orchestration) | Google Cloud Run | https://my-java-backend
 * [@PostConstruct (Lifecycle Initialization)](PostConstruct) Runs a method once the object is fully built and all its "plugs" (@Autowired) are connected.
 * [SnapshotListener](SnapshotListener) Listening for changes in the Firestore collections and documents
 * [@Autowired versus public static](AutowiredVsPublicStatic) Advantages and disadvantages to both
+* [REACTCLOUD](REACTCLOUD)
 
 
 # Notes
