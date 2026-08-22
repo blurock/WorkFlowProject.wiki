@@ -163,3 +163,53 @@ ret = FetchElement(element,dbkey,dinfo);
 
 ## Setting up keys
 
+### Set up SetOfSearchKeyTypes with several SearchKeyInfo
+
+```
+SetOfSearchKeyTypes 105 setofsearchkeytypes
+   0 The number of Allocated Keys
+     INT NumberOfAllocatedKeys Create
+   1 The Number of Keys Types
+     INT NumberOfKeyTypes Create
+   2 The set of key types
+     SearchKeyInfo KeyTypes Pointer Create Array=NumberOfKeyTypes
+   DONE
+
+keytypes = dinfo->Keys = AllocateSetOfSearchKeyTypes;
+
+  CreateSetOfSearchKeyTypes(keytypes, 0, 0, 5, 2, 0);
+  keytypes->NumberOfKeyTypes = 2;
+
+  keyinfo = keytypes->KeyTypes;
+  CreateSearchKeyInfo(keyinfo, DB_ID_SEARCH, "Search by ID", 20, 10, 0,
+                      InsertMolIDKey);
+  keyinfo = keytypes->KeyTypes + 1;
+  CreateSearchKeyInfo(keyinfo, DB_NAME_SEARCH, "Search by Name", 20, 10, 0,
+                      InsertMolNameKey);```
+```
+
+### Initializing the SetOfSearchKeys in SearchKeyInfo
+
+```
+SearchKeyInfo 104 searchkeyinfo
+   0 The initial number of keys allocated
+     INT InitialAllocation Create
+   1 The incremental allocation
+     INT AllocationIncrement Create
+   2 The set of keys
+     SetOfSearchKeys Keys Pointer Create
+   4 Routine to fill in keyword
+     FUNCTION InsertKey Create Return=void
+   DONE
+
+LOOPi(keys->NumberOfKeyTypes)
+CreateSetOfSearchKeys(key->Keys, i,key->Name,
+				     key->InitialAllocation,
+				     key->InitialAllocation,
+				     0);
+	       key->Keys->NumberOfKeys = 0;
+
+
+```
+
+
