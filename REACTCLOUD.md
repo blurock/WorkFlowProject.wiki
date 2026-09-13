@@ -7,7 +7,10 @@
 * [Implementation: cJSON-Based Structure Routines (WriteJSON & ReadJSON) in createstructures](REACTCLOUDReadWritecJSONBasedImplementation). [Walkthrough](REACTCLOUDReadWritecJSONBasedWalkthrough)
 * [Firestore Persistence for Classification Trees (Replacing DBF Storage)](REACTCLOUDFirestorePersistenceClassificatiionTreesImplementation)  [Walkthrough](REACTCLOUDFirestorePersistenceClassificatiionTreesWalkthrough)
 * [Instructions to create substructure summary](REACTCLOUDInstructionsSubstructureSummary) [python program to perform analysis](REACTCLOUDInstructionsSubstructureSummaryPython) [SCRIPT](REACTCLOUDInstructionsSubstructureSummaryScript)
-* [Instructions for the analysis of Reaction Patterns](REACTCLOUDInstructionsReactionPatternSummary) [SUMMARY](REACTCLOUDInstructionsReactionPatternSummarySummary) [PYTHON](REACTCLOUDInstructionsReactionPatternSummaryPython)[SCRIPT](REACTCLOUDInstructionsReactionPatternSummaryScript)
+* [Instructions for the analysis of Reaction Patterns](REACTCLOUDInstructionsReactionPatternSummary) 
+[SUMMARY](REACTCLOUDInstructionsReactionPatternSummarySummary) 
+[PYTHON](REACTCLOUDInstructionsReactionPatternSummaryPython)
+[SCRIPT](REACTCLOUDInstructionsReactionPatternSummaryScript)
 
 # Data
 
