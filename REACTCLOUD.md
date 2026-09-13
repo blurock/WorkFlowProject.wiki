@@ -17,3 +17,8 @@
 ## Substructures
 
 [Summary of substructures](REACTCLOUDSummaryOfSubstructures)
+
+## Reaction Patterns
+
+[Summary of Reaction Patterns](REACTCLOUDSummaryOfReactionPatterns)
+[Structures used in Reaction Patterns](REACTCLOUDSummaryOfReactionPatternsStructures)
