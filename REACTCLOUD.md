@@ -5,8 +5,8 @@
 * [Notes on Keys in Database](REACTCLOUDNotesOnKeywords)
 * [Implementation of ReadJSON an WriteJSON for structures](REACTCLOUDReadWriteJSONImplementation)   [Walkthrough](REACTCLOUDReadWriteJSONWalkthrough)
 * [Implementation: cJSON-Based Structure Routines (WriteJSON & ReadJSON) in createstructures](REACTCLOUDReadWritecJSONBasedImplementation). [Walkthrough](REACTCLOUDReadWritecJSONBasedWalkthrough)
-[Firestore Persistence for Classification Trees (Replacing DBF Storage)](REACTCLOUDFirestorePersistenceClassificatiionTreesImplementation)  [Walkthrough](REACTCLOUDFirestorePersistenceClassificatiionTreesWalkthrough)
-[Instructions to create substructure summary](REACTCLOUDInstructionsSubstructureSummary)
+* [Firestore Persistence for Classification Trees (Replacing DBF Storage)](REACTCLOUDFirestorePersistenceClassificatiionTreesImplementation)  [Walkthrough](REACTCLOUDFirestorePersistenceClassificatiionTreesWalkthrough)
+* [Instructions to create substructure summary](REACTCLOUDInstructionsSubstructureSummary)
 
 # Data
 
