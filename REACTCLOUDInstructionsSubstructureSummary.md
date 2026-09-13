@@ -1,4 +1,4 @@
-** Goal
+```** Goal
 The goal of this task is to summarize the set of all substructures. The sub task is to determine whether there are any duplicates.
 
 Examine all the substructure files listed in /Users/edwardblurock/git/WorkFlowProject/REACTCLOUD/programs/setup/readsubsset.sh and /Users/edwardblurock/git/WorkFlowProject/REACTCLOUD/programs/setup/extrasubs.sh
@@ -25,6 +25,6 @@ Order the lines in the summary table based on the general class name.
 5. Mark class in red if when there is suspected duplicate.
 6. Ask questions if unclear.
 
-
+```
 
 
