@@ -1,0 +1,2 @@
+```
+Perform a similar analysis of the reaction patterns in /Users/edwardblurock/git/WorkFlowProject/REACTCLOUD/data/rxn/rxnpats with the scripts /Users/edwardblurock/git/WorkFlowProject/REACTCLOUD/programs/setup/test.sh and /Users/edwardblurock/git/WorkFlowProject/REACTCLOUD/programs/setup/readpats.sh as a reference. Put the summary in ReactionPatternSummary```
