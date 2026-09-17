@@ -22,3 +22,8 @@
 
 * [Summary of Reaction Patterns](REACTCLOUDSummaryOfReactionPatterns)
 * [Structures used in Reaction Patterns](REACTCLOUDSummaryOfReactionPatternsStructures)
+
+# Code Details
+
+* [Architectural Guarantee of Synchronous Firestore Writes in REACTCLOUD & Orchestrator](REACTCLOUDSynchronousFirestore)
+
