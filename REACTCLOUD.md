@@ -11,6 +11,9 @@
 [SUMMARY](REACTCLOUDInstructionsReactionPatternSummarySummary) 
 [PYTHON](REACTCLOUDInstructionsReactionPatternSummaryPython)
 [SCRIPT](REACTCLOUDInstructionsReactionPatternSummaryScript)
+* [Implementation: Reaction Pattern Classifications & Equivalence Verification](REACTCLOUDRxnPatEquivalenceImplementation)
+[Walkthrough:](REACTCLOUDRxnPatEquivalenceWalkthrough)
+[Request](REACTCLOUDRxnPatEquivalenceRequest)
 
 # Data
 
