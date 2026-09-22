@@ -14,6 +14,9 @@
 * [Implementation: Reaction Pattern Classifications & Equivalence Verification](REACTCLOUDRxnPatEquivalenceImplementation)
 [Walkthrough:](REACTCLOUDRxnPatEquivalenceWalkthrough)
 [Request](REACTCLOUDRxnPatEquivalenceRequest)
+* Reaction and Reaction Pattern Check and Store: [User Input: ](REACTCLOUDRxnRxnPatCheckFormatDuplicateAndStoreUserInput)
+[Implementation:](REACTCLOUDRxnRxnPatCheckFormatDuplicateAndStoreImplementation)
+[User Input:](REACTCLOUDRxnRxnPatCheckFormatDuplicateAndStoreWalkthrough)
 
 # Data
 
