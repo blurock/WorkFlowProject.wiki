@@ -17,6 +17,10 @@
 * Reaction and Reaction Pattern Check and Store: [User Input: ](REACTCLOUDRxnRxnPatCheckFormatDuplicateAndStoreUserInput)
 [Implementation:](REACTCLOUDRxnRxnPatCheckFormatDuplicateAndStoreImplementation)
 [Walkthrough](REACTCLOUDRxnRxnPatCheckFormatDuplicateAndStoreWalkthrough)
+* Cleanup of Reaction and Reaction pattern format check: 
+[User Input](REACTCLOUDRxnRxnPatFormatCheckCleanupUserInput)
+[Implementation Plan](REACTCLOUDRxnRxnPatFormatCheckCleanupImplementation)
+[Walkthrough](REACTCLOUDRxnRxnPatFormatCheckCleanupUserWalkthrough)
 
 # Data
 
