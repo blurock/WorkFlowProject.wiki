@@ -68,7 +68,17 @@ gs://blurock-database.appspot.com/users/{uid}/sessions/{sessionId}/jobs/{jobId}/
 
 ---
 
-### 2.4. Firestore Job Document & File Manifest Schema
+### 2.4. Subtask & Internal Script Execution Policy
+- **Scope**: Internal helper shell scripts (e.g., `readpats.sh`, `readcheckreactionsascii.sh`, `runchemprg.sh`) and internal backend subroutines (such as Firestore lookups) operate within the boundary of the active parent job.
+- **Unified Log Stream**:
+  - Subtasks do **NOT** create separate Firestore job documents or individual GCS job directories.
+  - All standard output (`stdout`) and error output (`stderr`) produced by sub-scripts or helper tasks stream directly into the parent job's single `execution.log`.
+  - Generated output files from sub-scripts (e.g., `read.out`, `TestRxnList.out`) are collected and uploaded as job artifacts under `users/{uid}/sessions/{sessionId}/jobs/{jobId}/artifacts/`.
+- **Benefit**: Prevents job log fragmentation in Cloud Storage, avoids cluttering Firestore with micro-job documents, and preserves full continuous trace logs for debugging.
+
+---
+
+### 2.5. Firestore Job Document & File Manifest Schema
 Firestore document at `users/{uid}/jobs/{jobId}` is saved with a complete file manifest:
 
 ```json
