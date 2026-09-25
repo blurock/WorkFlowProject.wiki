@@ -39,5 +39,6 @@
 * [Classifications: Storage and Retrieval of objects](REACTCLOUDClassifications)
 * [Input for ReadInMechanism](REACTCLOUDReadInMechanismInput)
 * [Input of Reactions between Species](REACTCLOUDInputOfReactions)
+* Cloud Deployment Architecture: Log Redirection, GCS Session Storage & Firestore Manifest [Implementation](REACTCLOUDLogging)
 
 
