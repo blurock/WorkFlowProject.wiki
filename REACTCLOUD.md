@@ -22,6 +22,7 @@
 [Implementation Plan](REACTCLOUDRxnRxnPatFormatCheckCleanupImplementation)
 [Walkthrough](REACTCLOUDRxnRxnPatFormatCheckCleanupUserWalkthrough)
 * GDBM Removal [Implementation Plan](REACTCLOUDgdbmRemovalImplementationPlan) [Result](REACTCLOUDgdbmRemovalResult)
+* Backend Logging Organization [Implementation Plan](REACTCLOUDLoggingOrganizationPlan) [Result](REACTCLOUDLoggingOrganizationResult)
 
 # Data
 
