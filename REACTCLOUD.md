@@ -29,7 +29,10 @@
 [Input](REACTCLOUDMolSubExistenceCheck) 
 [Implemetation Plan](REACTCLOUDMolSubExistenceCheckImplementation)
 [Result](REACTCLOUDMolSubExistenceCheckResult)
-* 
+* Cloud Storage & Link-Based File Ingestion for REACTCLOUD 
+[Input](REACTCLOUDCloudStorageIngestionInput)
+[Implementation](REACTCLOUDCloudStorageIngestionImplementation)
+[Result](REACTCLOUDCloudStorageIngestionResult)
 
 
 # Data
