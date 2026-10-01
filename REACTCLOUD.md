@@ -33,6 +33,7 @@
 [Input](REACTCLOUDCloudStorageIngestionInput)
 [Implementation](REACTCLOUDCloudStorageIngestionImplementation)
 [Result](REACTCLOUDCloudStorageIngestionResult)
+* Target GCS Taxonomy Implementation [Summary](REACTCLOUDGCSTaxonomyForUploadFiles)
 
 
 # Data
