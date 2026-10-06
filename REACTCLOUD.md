@@ -34,6 +34,12 @@
 [Implementation](REACTCLOUDCloudStorageIngestionImplementation)
 [Result](REACTCLOUDCloudStorageIngestionResult)
 * Target GCS Taxonomy Implementation [Summary](REACTCLOUDGCSTaxonomyForUploadFiles)
+* Generate Reaction Pattern Class Interface: 
+[Input](REACTCLOUDRxnPatGenInterfaceInput)
+[ImplementationPlan](REACTCLOUDRxnPatGenInterfaceImplementation)
+[Setup](REACTCLOUDRxnPatGenInterfaceSetup)
+[Summary](REACTCLOUDRxnPatGenInterfaceSummary)
+
 
 
 # Data
