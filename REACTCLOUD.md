@@ -39,6 +39,8 @@
 [ImplementationPlan](REACTCLOUDRxnPatGenInterfaceImplementation)
 [Setup](REACTCLOUDRxnPatGenInterfaceSetup)
 [Summary](REACTCLOUDRxnPatGenInterfaceSummary)
+* Graphical Input of Molecule
+[Implmentation Plan](REACTCLOUDMoleculeGraphicalInput)
 
 
 
