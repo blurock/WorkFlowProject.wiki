@@ -41,6 +41,7 @@
 [Summary](REACTCLOUDRxnPatGenInterfaceSummary)
 * Graphical Input of Molecule
 [Implmentation Plan](REACTCLOUDMoleculeGraphicalInput)
+[Implmentation Plan 2](REACTCLOUDMoleculeGraphicalInput2)
 
 
 
