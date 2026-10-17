@@ -126,7 +126,7 @@ The input fields have been updated to a **high-contrast light style** across all
 Viewed NO-NO2Conversion.thm:9248-9285
 ***
 
-
+```
 Searched for "Electronic"
 Viewed electronic-properties-card.component.ts:1-139
 Viewed atomic-radii-card.component.ts:1-116
@@ -199,7 +199,7 @@ Searched for "moleculeSdfPreview"
 Edited graphical-molecule-input.component.ts
 Ran command: `npm run build`
 Ran command: `git status --short`
-
+```
 The requested corrections have been implemented and verified with a clean production build:
 
 ### 1. Panel 1: Simplified Structure Classification
