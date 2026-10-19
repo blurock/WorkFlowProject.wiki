@@ -1,3 +1,4 @@
+```
 Viewed ExecuteReactionPattern.md:1-58
 Viewed Decomposition.lsr:1-16
 Listed directory submechanisms
@@ -33,6 +34,7 @@ Viewed task-dashboard.component.html:1-100
 Viewed task-dashboard.component.html:101-140
 Viewed task-category-registry.service.ts:1-100
 Viewed task-category-registry.service.ts:101-140
+```
 
 Here is the comprehensive implementation plan for the **Test Reaction Pattern** panel based on [ExecuteReactionPattern.md](file:///Users/edwardblurock/git/WorkFlowProject/REACTInterface/src/app/components/ExecuteReactionPattern.md), existing components like [`SubmechanismCreatorComponent`](file:///Users/edwardblurock/git/WorkFlowProject/REACTInterface/src/app/components/submechanism-creator/submechanism-creator.component.ts), and the newly created [`RxnPatternTreeService`](file:///Users/edwardblurock/git/WorkFlowProject/REACTInterface/src/app/services/rxn-pattern-tree.service.ts).
 
