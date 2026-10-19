@@ -42,6 +42,10 @@
 * Graphical Input of Molecule
 [Implmentation Plan](REACTCLOUDMoleculeGraphicalInput)
 [Implmentation Plan 2](REACTCLOUDMoleculeGraphicalInput2)
+* Test Set of Reaction Patterns
+[Input](REACTCLOUDTestRxnPatsInput)
+[Implementation Plan](REACTCLOUDTestRxnPatsImplementation)
+[Summary](REACTCLOUDTestRxnPatsSummary)
 
 
 
