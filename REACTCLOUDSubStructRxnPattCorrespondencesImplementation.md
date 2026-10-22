@@ -1,3 +1,4 @@
+```
 Searched for "(h)(h)(h)cooh"
 Viewed subsPeroxy.sdf:85-140
 Searched for "c(h)(h)(h)(ooh)"
@@ -47,6 +48,7 @@ Searched for "(h)(h)(h)cooh"
 Ran command: `python3 generate_reaction_pattern_substructures.py`
 Searched for "(h)(h)(h)cooh"
 Ran command: `git diff REACTCLOUD/data/rxn/rxnpats/ REACTCLOUD/data/rxn1/rxnpats/ REACTCLOUD/rxn/read.lst`
+```
 
 All occurrences of `(h)(h)(h)cooh` in the reaction pattern files (`*.lst`) have been replaced with `c(h)(h)(h)(ooh)`, and the atom correspondences and bond parameters have been adjusted.
 
