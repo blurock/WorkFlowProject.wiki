@@ -1,3 +1,7 @@
+This represents an example of where a minimal prompt is given to fix data.
+
+In this case, two substructures were found to be equivalent. However, their atom ordering are different. The task is to replace the occurances of the first substructure in reaction patterns with the second substructure. This entails adjustment of the atom-to-atom correspondences in the reaction patterns. The prompt does not show how the substructure atom ordering differ and also does not explicitely show how to adjust the correpondences. It accomplishes this on its own.
+
 The structure (h)(h)(h)cooh is equivalent to c(h)(h)(h)(ooh). replace all occurances of  (h)(h)(h)cooh with c(h)(h)(h)(ooh). In the reaction patterns, the atom atom correspondences have to be adjusted. 
 ```grep '(h)(h)(h)cooh' *.lst  
 AldehydeHAbstraction.lst:AldehydeHAbstractionCH3O2-(hh)    (h)(h)c(o) (h)(h)(h)coo. = (h).c(o) (h)(h)(h)cooh
