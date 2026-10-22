@@ -46,6 +46,9 @@
 [Input](REACTCLOUDTestRxnPatsInput)
 [Implementation Plan](REACTCLOUDTestRxnPatsImplementation)
 [Summary](REACTCLOUDTestRxnPatsSummary)
+Example of fixing substructures and reaction patterns [
+Prompt](REACTCLOUDSubStructRxnPattCorrespondencesQuery)
+
 
 
 
