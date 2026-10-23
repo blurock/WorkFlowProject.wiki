@@ -49,6 +49,11 @@
 Example of fixing substructures and reaction patterns 
 [Prompt](REACTCLOUDSubStructRxnPattCorrespondencesQuery)
 [Implemetation](REACTCLOUDSubStructRxnPattCorrespondencesImplementation)
+Mechanism Pathway Creation Interface and Storage in Firebase
+[Prompt](REACTCLOUDMechPathCreateStoragePrompt)
+[Implementation](REACTCLOUDMechPathCreateStorageImplementation)
+
+
 
 
 
