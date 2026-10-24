@@ -69,6 +69,7 @@ cd /Users/edwardblurock/git/WorkFlowProject/REACTCLOUD/programs/setup
 - `--uid=<uid>`: Target a specific user UID (defaults to `$REACT_USER_UID` or `UOqk0KtFtaXma5TGsi8Seh9RMbx1`).
 
 ---
+# AI Creation of Script
 ```
 Listed directory setup
 Viewed readpats.sh:1-35
