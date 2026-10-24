@@ -55,7 +55,9 @@ Mechanism Pathway Creation Interface and Storage in Firebase
 
 
 
-
+# Scripts
+* Initialize Reaction Pattern Database [Documentation](REACTCLOUDInitializeRxnPats)
+* Populate Database Scripts: [Scripts](REACTCLOUDPopulateDatabase) 
 
 
 
