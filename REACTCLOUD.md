@@ -55,6 +55,10 @@
 * Ketcher Substructure/Molecule Search
 [Modified Prompt](REACTCLOUDKetcherSubstructureMoleculeSearchPrompt)
 [Implementation](REACTCLOUDKetcherSubstructureMoleculeSearchImplementation)
+* Mechanism Pathway Creator 
+[Prompt](REACTCLOUDMechanismPathwayCreatorPrompt)
+[Implementation](REACTCLOUDMechanismPathwayCreatorImplementation)
+
 
 
 
