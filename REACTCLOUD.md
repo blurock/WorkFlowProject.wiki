@@ -46,14 +46,14 @@
 [Input](REACTCLOUDTestRxnPatsInput)
 [Implementation Plan](REACTCLOUDTestRxnPatsImplementation)
 [Summary](REACTCLOUDTestRxnPatsSummary)
-Example of fixing substructures and reaction patterns 
+* Example of fixing substructures and reaction patterns 
 [Prompt](REACTCLOUDSubStructRxnPattCorrespondencesQuery)
 [Implemetation](REACTCLOUDSubStructRxnPattCorrespondencesImplementation)
-Mechanism Pathway Creation Interface and Storage in Firebase
+* Mechanism Pathway Creation Interface and Storage in Firebase
 [Prompt](REACTCLOUDMechPathCreateStoragePrompt)
 [Implementation](REACTCLOUDMechPathCreateStorageImplementation)
-Ketcher Substructure/Molecule Search
-[Prompt](REACTCLOUDKetcherSubstructureMoleculeSearchPrompt)
+* Ketcher Substructure/Molecule Search
+[Modified Prompt](REACTCLOUDKetcherSubstructureMoleculeSearchPrompt)
 [Implementation](REACTCLOUDKetcherSubstructureMoleculeSearchImplementation)
 
 
