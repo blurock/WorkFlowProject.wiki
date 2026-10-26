@@ -52,6 +52,9 @@ Example of fixing substructures and reaction patterns
 Mechanism Pathway Creation Interface and Storage in Firebase
 [Prompt](REACTCLOUDMechPathCreateStoragePrompt)
 [Implementation](REACTCLOUDMechPathCreateStorageImplementation)
+Ketcher Substructure/Molecule Search
+[Prompt](REACTCLOUDKetcherSubstructureMoleculeSearchPrompt)
+[Implementation](REACTCLOUDKetcherSubstructureMoleculeSearchImplementation)
 
 
 
