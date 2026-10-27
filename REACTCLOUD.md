@@ -58,6 +58,8 @@
 * Mechanism Pathway Creator 
 [Prompt](REACTCLOUDMechanismPathwayCreatorPrompt)
 [Implementation](REACTCLOUDMechanismPathwayCreatorImplementation)
+Mechanism Path Cleanup
+[Summary](REACTCLOUDMechanismPathCleanup)
 
 
 
