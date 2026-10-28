@@ -61,6 +61,8 @@
 Mechanism Path Cleanup
 [Summary](REACTCLOUDMechanismPathCleanup)
 [SummaryII](REACTCLOUDMechanismPathCleanupII)
+Using GCS for files
+[Summary of Implementation](REACTCLOUDUsingGCSForFiles)
 
 
 
