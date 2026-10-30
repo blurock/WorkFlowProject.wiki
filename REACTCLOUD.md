@@ -58,12 +58,12 @@
 * Mechanism Pathway Creator 
 [Prompt](REACTCLOUDMechanismPathwayCreatorPrompt)
 [Implementation](REACTCLOUDMechanismPathwayCreatorImplementation)
-Mechanism Path Cleanup
+* Mechanism Path Cleanup
 [Summary](REACTCLOUDMechanismPathCleanup)
 [SummaryII](REACTCLOUDMechanismPathCleanupII)
-Using GCS for files
+* Using GCS for files
 [Summary of Implementation](REACTCLOUDUsingGCSForFiles)
-Minimize Mechanism transfer over HTTP Response
+* Minimize Mechanism transfer over HTTP Response
 [Prompt](REACTCLOUDMinimizeMechanismTransferOverHTTPResponsePrompt)
 [Implementation](REACTCLOUDMinimizeMechanismTransferOverHTTPResponseImplementation)
 [Summary](REACTCLOUDMinimizeMechanismTransferOverHTTPResponseSummary)
