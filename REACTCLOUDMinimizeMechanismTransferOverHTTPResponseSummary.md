@@ -1,3 +1,4 @@
+```
 Viewed server.js:1715-1765
 Viewed server.js:1830-1885
 Searched for "BUCKET_NAME"
@@ -59,7 +60,7 @@ We'll check the build status to ensure everything compiles cleanly.
 
 Used tool: manage_task
 Ran command: `git status -s`
-
+```
 All recommendations and requirements have been fully implemented and verified.
 
 ---
