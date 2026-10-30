@@ -63,6 +63,11 @@ Mechanism Path Cleanup
 [SummaryII](REACTCLOUDMechanismPathCleanupII)
 Using GCS for files
 [Summary of Implementation](REACTCLOUDUsingGCSForFiles)
+Minimize Mechanism transfer over HTTP Response
+[Prompt](REACTCLOUDMinimizeMechanismTransferOverHTTPResponsePrompt)
+[Implementation](REACTCLOUDMinimizeMechanismTransferOverHTTPResponseImplementation)
+[Summary](REACTCLOUDMinimizeMechanismTransferOverHTTPResponseSummary)
+
 
 
 
