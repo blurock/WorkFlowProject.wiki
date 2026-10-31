@@ -67,6 +67,11 @@
 [Prompt](REACTCLOUDMinimizeMechanismTransferOverHTTPResponsePrompt)
 [Implementation](REACTCLOUDMinimizeMechanismTransferOverHTTPResponseImplementation)
 [Summary](REACTCLOUDMinimizeMechanismTransferOverHTTPResponseSummary)
+* Molecule/Substructure update: 
+[Prompt](REACTInterfaceMoleculeSelectionPrompt)
+[Summary](REACTInterfaceMoleculeSelectionSummary)
+
+
 
 
 
