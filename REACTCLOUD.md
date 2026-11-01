@@ -1,17 +1,26 @@
 # AI Implementations
 
-* [Implementation Plan - User Data Cloud Storage Synchronization & FClose Tracking](REACTCLOUDImplementationUserDataCloudStorage)
+* User Data Cloud Storage Synchronization & FClose Tracking [Implementation Plan](REACTCLOUDImplementationUserDataCloudStorage)
 * [Generic Browser File Input Component & "Read Molecule Properties from File"](REACTCLOUDImplementationGenericFileInputComponent)
 * [Notes on Keys in Database](REACTCLOUDNotesOnKeywords)
-* [Implementation of ReadJSON an WriteJSON for structures](REACTCLOUDReadWriteJSONImplementation)   [Walkthrough](REACTCLOUDReadWriteJSONWalkthrough)
-* [Implementation: cJSON-Based Structure Routines (WriteJSON & ReadJSON) in createstructures](REACTCLOUDReadWritecJSONBasedImplementation). [Walkthrough](REACTCLOUDReadWritecJSONBasedWalkthrough)
-* [Firestore Persistence for Classification Trees (Replacing DBF Storage)](REACTCLOUDFirestorePersistenceClassificatiionTreesImplementation)  [Walkthrough](REACTCLOUDFirestorePersistenceClassificatiionTreesWalkthrough)
-* [Instructions to create substructure summary](REACTCLOUDInstructionsSubstructureSummary) [python program to perform analysis](REACTCLOUDInstructionsSubstructureSummaryPython) [SCRIPT](REACTCLOUDInstructionsSubstructureSummaryScript)
-* [Instructions for the analysis of Reaction Patterns](REACTCLOUDInstructionsReactionPatternSummary) 
+* ReadJSON an WriteJSON for structures
+[Implementation](REACTCLOUDReadWriteJSONImplementation)   
+[Walkthrough](REACTCLOUDReadWriteJSONWalkthrough)
+* JSON-Based Structure Routines (WriteJSON & ReadJSON) in createstructures
+[Implementation](REACTCLOUDReadWritecJSONBasedImplementation). 
+[Walkthrough](REACTCLOUDReadWritecJSONBasedWalkthrough)
+* FirestorePersistence for Classification Trees (Replacing DBF Storage)
+[Implemeentation ](REACTCLOUDFirestorePersistenceClassificatiionTreesImplementation)  
+[Walkthrough](REACTCLOUDFirestorePersistenceClassificatiionTreesWalkthrough)
+* [Instructions to create substructure summary](REACTCLOUDInstructionsSubstructureSummary) 
+* [python program to perform analysis](REACTCLOUDInstructionsSubstructureSummaryPython) 
+[SCRIPT](REACTCLOUDInstructionsSubstructureSummaryScript)
+* Instructions for the analysis of Reaction Patterns[Summary](REACTCLOUDInstructionsReactionPatternSummary) 
 [SUMMARY](REACTCLOUDInstructionsReactionPatternSummarySummary) 
 [PYTHON](REACTCLOUDInstructionsReactionPatternSummaryPython)
 [SCRIPT](REACTCLOUDInstructionsReactionPatternSummaryScript)
-* [Implementation: Reaction Pattern Classifications & Equivalence Verification](REACTCLOUDRxnPatEquivalenceImplementation)
+* Reaction Pattern Classifications & Equivalence Verification
+[Implementation](REACTCLOUDRxnPatEquivalenceImplementation)
 [Walkthrough:](REACTCLOUDRxnPatEquivalenceWalkthrough)
 [Request](REACTCLOUDRxnPatEquivalenceRequest)
 * Reaction and Reaction Pattern Check and Store: [User Input: ](REACTCLOUDRxnRxnPatCheckFormatDuplicateAndStoreUserInput)
