@@ -88,6 +88,10 @@
 [Implementation](REACTCLOUDCachedFilesImplementation)
 [Summary](REACTCLOUDCachedFilesSummary)
 [Skill](REACTCLOUDCachedFilesSkill)
+Organization of Mechanisms (lists)
+[Prompt](REACTCLOUDOrganizationofMechanismsPrompt)
+[Implementation](REACTCLOUDOrganizationofMechanismsImplementation)
+[Summary](REACTCLOUDOrganizationofMechanismsSummary)
 
 
 
