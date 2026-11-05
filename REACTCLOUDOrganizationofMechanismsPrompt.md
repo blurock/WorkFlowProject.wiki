@@ -1,0 +1,1 @@
+Here is an architectural analysis, recommendations, and an implementation plan for separating test mechanisms from production submechanisms and combined mechanisms, organizing them in Firestore and Cloud Storage, and presenting them in the interface grouped by target molecule.
