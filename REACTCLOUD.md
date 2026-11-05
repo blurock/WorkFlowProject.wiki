@@ -87,6 +87,7 @@
 [Prompt](REACTCLOUDCachedFilesPrompt)
 [Implementation](REACTCLOUDCachedFilesImplementation)
 [Summary](REACTCLOUDCachedFilesSummary)
+[Skill](REACTCLOUDCachedFilesSkill)
 
 
 
