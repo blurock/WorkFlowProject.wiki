@@ -85,8 +85,8 @@
 [Summary](REACTInterfaceSecuritySummary)
 * Fixing cached files associated with runs
 [Prompt](REACTCLOUDCachedFilesPrompt)
-[Prompt](REACTCLOUDCachedFilesImplementation)
-[Prompt](REACTCLOUDCachedFilesSummary)
+[Implementation](REACTCLOUDCachedFilesImplementation)
+[Summary](REACTCLOUDCachedFilesSummary)
 
 
 
