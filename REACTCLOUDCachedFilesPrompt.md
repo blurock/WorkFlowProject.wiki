@@ -1,0 +1,1 @@
+Can you explain why cached files are necessary? When would a cached file be used?  For lists, such as molecule, etc. lists?.  If they are necessary, then a maybe a catalog of which files are generated for each task. Answer these questions and suggest an implementation plan.
