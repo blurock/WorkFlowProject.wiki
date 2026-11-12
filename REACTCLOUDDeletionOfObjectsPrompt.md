@@ -1,0 +1,1 @@
+Write an implementation plan for deleting an firebase object. This should take into account not only deleting the object, but taking care of its entry in the classifications. Are there any other problems that could arise?
