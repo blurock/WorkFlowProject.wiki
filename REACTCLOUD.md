@@ -92,7 +92,7 @@ Organization of Mechanisms (lists)
 [Prompt](REACTCLOUDOrganizationofMechanismsPrompt)
 [Implementation](REACTCLOUDOrganizationofMechanismsImplementation)
 [Summary](REACTCLOUDOrganizationofMechanismsSummary)
-Deletion of Objects
+* Deletion of Objects
 [Prompt](REACTCLOUDDeletionOfObjectsPrompt)
 [Implementation](REACTCLOUDDeletionOfObjectsImplementation)
 [Summary](REACTCLOUDDeletionOfObjectsSummary)
