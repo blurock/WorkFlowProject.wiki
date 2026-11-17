@@ -96,6 +96,11 @@ Organization of Mechanisms (lists)
 [Prompt](REACTCLOUDDeletionOfObjectsPrompt)
 [Implementation](REACTCLOUDDeletionOfObjectsImplementation)
 [Summary](REACTCLOUDDeletionOfObjectsSummary)
+* REACT Database & System Administration Panel
+[Prompt](REACTCLOUDSystemAdministrationPanelPrompt)
+[Implementation](REACTCLOUDSystemAdministrationPanelImplementation)
+[Summary](REACTCLOUDSystemAdministrationPanelSummary)
+
 
 
 
