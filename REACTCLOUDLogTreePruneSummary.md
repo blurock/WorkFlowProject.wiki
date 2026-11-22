@@ -1,3 +1,4 @@
+```
 Ran find log and task-catalog endpoints in server.js
 Analyzed server.js:L1705-1845
 Analyzed server.js:L2595-2630
@@ -26,6 +27,7 @@ Edited logging-admin.component.html
 Edited logging-admin.component.html
 Edited logging-admin.component.scss
 Created SKILL.md
+```
 Ran verify backend syntax and frontend TypeScript · Exited with code 2
 Edited logging-admin.component.ts
 Ran verify backend syntax and frontend TypeScript
