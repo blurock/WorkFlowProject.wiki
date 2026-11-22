@@ -100,6 +100,11 @@ Organization of Mechanisms (lists)
 [Prompt](REACTCLOUDSystemAdministrationPanelPrompt)
 [Implementation](REACTCLOUDSystemAdministrationPanelImplementation)
 [Summary](REACTCLOUDSystemAdministrationPanelSummary)
+* Log Tree and pruning 
+[Prompt](REACTCLOUDLogTreePrunePrompt)
+[Implmentation](REACTCLOUDLogTreePruneImplementation)
+[Summary](REACTCLOUDLogTreePruneSummary)
+
 
 
 
