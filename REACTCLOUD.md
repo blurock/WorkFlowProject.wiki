@@ -111,6 +111,7 @@ Organization of Mechanisms (lists)
 Initial Docker Creation and initial port [Prompt](AnalysisSuiteDockerCreationPrompt)
  [Implementation](AnalysisSuiteDockerCreationImplementation)
 [Prompt](AnalysisSuiteDockerCreationPrompt)
+Phase 0 of Implementation [Summary](AnalysisSutieDockerCreationPhase0)
 
 
 
