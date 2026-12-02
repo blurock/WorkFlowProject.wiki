@@ -108,10 +108,12 @@ Organization of Mechanisms (lists)
 
 
 # AI Implementations for AnalysisSuite
-Initial Docker Creation and initial port [Prompt](AnalysisSuiteDockerCreationPrompt)
+ * Initial Docker Creation and initial port [Prompt](AnalysisSuiteDockerCreationPrompt)
  [Implementation](AnalysisSuiteDockerCreationImplementation)
 [Prompt](AnalysisSuiteDockerCreationPrompt)
-Phase 0 of Implementation [Summary](AnalysisSutieDockerCreationPhase0)
+ * Phase 0 of Implementation [Summary](AnalysisSutieDockerCreationPhase0)
+* Further Developments (Copy paste of chat)
+[Chat](AnalysisSuiteChat)
 
 
 
