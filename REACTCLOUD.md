@@ -104,6 +104,8 @@ Organization of Mechanisms (lists)
 [Prompt](REACTCLOUDLogTreePrunePrompt)
 [Implmentation](REACTCLOUDLogTreePruneImplementation)
 [Summary](REACTCLOUDLogTreePruneSummary)
+* combined mechanism interface
+[Prompt](REACTCLOUDCombinedMechanismInterfacePrompt)
 
 
 
