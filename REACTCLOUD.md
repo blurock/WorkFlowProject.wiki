@@ -117,6 +117,9 @@ Organization of Mechanisms (lists)
  * Phase 0 of Implementation [Summary](AnalysisSutieDockerCreationPhase0)
 * Further Developments (Copy paste of chat)
 [Chat](AnalysisSuiteChat)
+* 
+* Phase I [summary](AnalysisSuitePublishPhaseI)
+
 
 
 
