@@ -1,3 +1,4 @@
+```
 Viewed server.js:30-48
 Viewed server.js:95-270
 Edited server.js
@@ -88,7 +89,7 @@ Ran command: `/Users/edwardblurock/git/WorkFlowProject/start_react_stack.sh --st
 Ran command: `/Users/edwardblurock/git/WorkFlowProject/start_react_stack.sh --stop && /Users/edwardblurock/git/WorkFlowProject/start_react_stack.sh`
 
 I have completed the full implementation of the GNU DBM (`gdbm`) removal plan across the entire codebase.
-
+```
 ### Summary of Completed Changes
 
 1. **Node.js Orchestrator Clean-up** ([`server.js`](file:///Users/edwardblurock/git/WorkFlowProject/REACTCLOUD/orchestrator/server.js)):
