@@ -111,6 +111,10 @@ Organization of Mechanisms (lists)
 [Prompt](REACTCLOUDTemporaryMoleculeManagementPrompt)
 [Implementation](REACTCLOUDTemporaryMoleculeManagementImplementation)
 [Summary](REACTCLOUDTemporaryMoleculeManagementSummary)
+* Reorganize Sidebar 
+[Prompt](REACTCLOUDReorganizeSideBarPrompt)
+[ImplementationPlan](REACTCLOUDReorganizeSideBarPlan)
+[Summary](REACTCLOUDReorganizeSideBarSummary)
 
 
 
