@@ -115,6 +115,11 @@ Organization of Mechanisms (lists)
 [Prompt](REACTCLOUDReorganizeSideBarPrompt)
 [ImplementationPlan](REACTCLOUDReorganizeSideBarPlan)
 [Summary](REACTCLOUDReorganizeSideBarSummary)
+* Debugging Atom numbering, especially for reactions
+[Prompt](REACTCLOUDAtomNumberingPrompt)
+[Plan](REACTCLOUDAtomNumberingPlan)
+[Summary](REACTCLOUDAtomNumberingSummary)
+
 
 
 
