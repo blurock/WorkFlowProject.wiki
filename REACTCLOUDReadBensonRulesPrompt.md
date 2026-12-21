@@ -1,0 +1,1 @@
+Where in the REACTCLOUD or ANALYSISCLOUD can benson tables for molecules be read in. What commands would be used and what is the exact format.
