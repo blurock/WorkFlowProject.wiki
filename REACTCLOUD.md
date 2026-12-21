@@ -122,8 +122,11 @@ Organization of Mechanisms (lists)
 
 
 # Code Analysis
-Tutorials [Summary](REACTCLOUDTutorialsStructure)
-Reading in Benson Rules [Summary](REACTCLOUDReadBensonRules)
+* Tutorials 
+[Summary](REACTCLOUDTutorialsStructure)
+* Reading in Benson Rules 
+[Prompt](REACTCLOUDReadBensonRulesPrompt)
+[Summary](REACTCLOUDReadBensonRules)
 
 
 # AI Implementations for AnalysisSuite
