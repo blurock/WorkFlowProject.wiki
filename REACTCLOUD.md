@@ -163,6 +163,8 @@ Pyrrole SI Conversion Report
 [Prompt](DataPyroleFromPaperConversionPrompt)
 [Plan](DataPyroleFromPaperConversionPlan)
 [Summary](DataPyroleFromPaperConversionSummary)
+[ConversionSummary](DataPyroleFromPaperConversionSummarySummary)
+[Script](DataPyroleFromPaperConversionScript)
 
 
 ## Substructures
