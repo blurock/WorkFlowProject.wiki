@@ -159,6 +159,12 @@ Organization of Mechanisms (lists)
 
 # Data
 
+Pyrrole SI Conversion Report
+[Prompt](DataPyroleFromPaperConversionPrompt)
+[Plan](DataPyroleFromPaperConversionPlan)
+[Summary](DataPyroleFromPaperConversionSummary)
+
+
 ## Substructures
 
 [Summary of substructures](REACTCLOUDSummaryOfSubstructures)
